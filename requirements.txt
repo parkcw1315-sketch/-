@@ -1,0 +1,1 @@
+streamlit, finance-datareader, pandas_ta, pandas
